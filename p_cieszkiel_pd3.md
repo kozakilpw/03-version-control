@@ -1,0 +1,1 @@
+równanie fouriera
